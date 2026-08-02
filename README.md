@@ -1,6 +1,12 @@
-# AI Website Production System MVP
+# AI Website Production System
 
 Builds a five-page Entropy Studios reference website from an approved specification and sourced fact registry.
+
+## Live website
+
+[View the generated production site](https://ai-website-production-system.vercel.app)
+
+The deployed output includes responsive pages, conversion tracking hooks, a public email inquiry flow, sitemap generation, and a machine-readable QA report.
 
 ## Generate and validate
 
@@ -17,7 +23,6 @@ python3 preview_server.py --dist dist
 python3 -m unittest discover -s tests -v
 ```
 
-## Current boundary
+## Product boundary
 
-The MVP uses deterministic templates instead of model-generated copy. This preserves provenance and gives the next AI generation phase a stable evaluation baseline. Production deployment remains out of scope until preview approval.
-
+The system uses deterministic templates instead of model-generated copy. This preserves provenance and gives later AI generation a stable evaluation baseline. The live reference site uses abstract visual direction because client photography was not bundled into this repository.
