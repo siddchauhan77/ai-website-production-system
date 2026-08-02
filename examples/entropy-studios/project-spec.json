@@ -1,0 +1,14 @@
+{
+  "business_name": "Entropy Studios",
+  "audience": "Event organizers and growing brands in Texas",
+  "primary_conversion": "request_quote",
+  "service_area": "Texas",
+  "base_url": "https://ai-website-production-system.vercel.app",
+  "pages": [
+    {"slug":"/","title":"Photography and Video","description":"Event and brand photography built around the moments and proof your audience remembers.","heading":"Make the work feel as significant as it was.","fact_keys":["ddn","ddcon"],"cta":"request_quote","intent":"brand discovery"},
+    {"slug":"/services","title":"Services","description":"Photography and video coverage for events, brands, and campaigns.","heading":"Coverage designed around the result.","fact_keys":["services","travel"],"cta":"request_quote","intent":"service comparison"},
+    {"slug":"/work","title":"Selected Work","description":"Selected event, travel, and media production experience.","heading":"Work built in motion.","fact_keys":["ddn","travel","podcast"],"cta":"request_quote","intent":"portfolio validation"},
+    {"slug":"/about","title":"About","description":"Sidd Chauhan is a Texas-based photographer, videographer, and AI-native operator.","heading":"Creative direction with an operator's discipline.","fact_keys":["identity","feature"],"cta":"request_quote","intent":"credibility"},
+    {"slug":"/contact","title":"Request a Quote","description":"Share the event, campaign, or production scope and receive a focused follow-up.","heading":"Tell us what needs to be captured.","fact_keys":["services"],"cta":"lead_form_started","cta_label":"Start the brief","intent":"lead conversion","page_type":"contact"}
+  ]
+}

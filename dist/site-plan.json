@@ -1,0 +1,113 @@
+{
+  "business_name": "Entropy Studios",
+  "page_count": 5,
+  "primary_conversion": "request_quote",
+  "pages": [
+    {
+      "slug": "/",
+      "intent": "brand discovery",
+      "cta": "request_quote",
+      "internal_links": [
+        "/services",
+        "/work",
+        "/about"
+      ],
+      "provenance": [
+        {
+          "fact_key": "ddn",
+          "source": "about-me.md#credentials-ddn"
+        },
+        {
+          "fact_key": "ddcon",
+          "source": "about-me.md#credentials-ddcon"
+        }
+      ]
+    },
+    {
+      "slug": "/services",
+      "intent": "service comparison",
+      "cta": "request_quote",
+      "internal_links": [
+        "/",
+        "/work",
+        "/about"
+      ],
+      "provenance": [
+        {
+          "fact_key": "services",
+          "source": "about-business.md#revenue-tracking"
+        },
+        {
+          "fact_key": "travel",
+          "source": "about-me.md#credentials-twc"
+        }
+      ]
+    },
+    {
+      "slug": "/work",
+      "intent": "portfolio validation",
+      "cta": "request_quote",
+      "internal_links": [
+        "/",
+        "/services",
+        "/about"
+      ],
+      "provenance": [
+        {
+          "fact_key": "ddn",
+          "source": "about-me.md#credentials-ddn"
+        },
+        {
+          "fact_key": "travel",
+          "source": "about-me.md#credentials-twc"
+        },
+        {
+          "fact_key": "podcast",
+          "source": "about-me.md#credentials-podcast"
+        }
+      ]
+    },
+    {
+      "slug": "/about",
+      "intent": "credibility",
+      "cta": "request_quote",
+      "internal_links": [
+        "/",
+        "/services",
+        "/work"
+      ],
+      "provenance": [
+        {
+          "fact_key": "identity",
+          "source": "about-me.md#identity"
+        },
+        {
+          "fact_key": "feature",
+          "source": "about-me.md#media-feature"
+        }
+      ]
+    },
+    {
+      "slug": "/contact",
+      "intent": "lead conversion",
+      "cta": "lead_form_started",
+      "internal_links": [
+        "/",
+        "/services",
+        "/work"
+      ],
+      "provenance": [
+        {
+          "fact_key": "services",
+          "source": "about-business.md#revenue-tracking"
+        }
+      ]
+    }
+  ],
+  "events": [
+    "lead_form_started",
+    "lead_form_submitted",
+    "lead_form_failed",
+    "email_clicked"
+  ]
+}
